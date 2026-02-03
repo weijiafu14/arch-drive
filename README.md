@@ -54,17 +54,15 @@ In `/loop` mode, Claude becomes a dispatcher:
 
 ## Installation
 
-1. Copy the `.claude/commands/` folder to your project root
-2. Create `.claude/skills/overview/SKILL.md` for your project (or let `/save` create it automatically)
-3. Start using `/arch`, `/save`, and `/loop`
-
 ```bash
 # Clone this repo
-git clone https://github.com/user/arch-drive.git
+git clone https://github.com/weijiafu14/arch-drive.git
 
 # Copy commands to your project
-cp -r arch-drive/.claude/commands your-project/.claude/
+cp -r arch-drive/.claude your-project/
 ```
+
+That's it. No manual setup needed - `/save` automatically creates skill files on first use.
 
 ## Usage
 
@@ -168,10 +166,9 @@ arch-drive is **pure prompt engineering**:
 
 ## Best Practices
 
-1. **Start with overview** - Create `.claude/skills/overview/SKILL.md` first
-2. **Save frequently** - After each significant discovery, run `/save`
-3. **Use /arch before coding** - Never modify code without loading context
-4. **Trust /loop** - Let it run, don't micro-manage
+1. **Save frequently** - After each significant discovery, run `/save` (first run auto-creates overview)
+2. **Use /arch before coding** - Never modify code without loading context
+3. **Trust /loop** - Let it run, don't micro-manage
 
 ## Examples
 

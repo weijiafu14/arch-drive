@@ -54,17 +54,15 @@ Phase 3: 完成汇报
 
 ## 安装
 
-1. 把 `.claude/commands/` 文件夹复制到你的项目根目录
-2. 创建 `.claude/skills/overview/SKILL.md`（或让 `/save` 自动创建）
-3. 开始使用 `/arch`、`/save` 和 `/loop`
-
 ```bash
 # 克隆仓库
-git clone https://github.com/user/arch-drive.git
+git clone https://github.com/weijiafu14/arch-drive.git
 
-# 复制命令到你的项目
-cp -r arch-drive/.claude/commands your-project/.claude/
+# 复制 .claude 目录到你的项目
+cp -r arch-drive/.claude your-project/
 ```
+
+完事。不需要手动配置 - `/save` 第一次使用时会自动创建 skill 文件。
 
 ## 使用方法
 
@@ -168,10 +166,9 @@ arch-drive 是**纯 prompt 工程**：
 
 ## 最佳实践
 
-1. **从 overview 开始** - 先创建 `.claude/skills/overview/SKILL.md`
-2. **频繁保存** - 每次重要发现后运行 `/save`
-3. **改代码前用 /arch** - 永远不要不加载上下文就改代码
-4. **信任 /loop** - 让它跑，不要微管理
+1. **频繁保存** - 每次重要发现后运行 `/save`（首次会自动创建 overview）
+2. **改代码前用 /arch** - 永远不要不加载上下文就改代码
+3. **信任 /loop** - 让它跑，不要微管理
 
 ## 示例
 
